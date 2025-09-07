@@ -1,0 +1,14 @@
+.Rproj.user/
+.Rhistory
+.RData
+.DS_Store
+*_cache/
+cache/
+*_files/
+*.utf8.md
+*.knit.md
+_site/
+.Renviron
+
+
+
